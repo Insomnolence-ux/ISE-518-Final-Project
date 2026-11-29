@@ -37,6 +37,11 @@ Make sure this repository is **public**, so the instructor can open it without a
 ## How to run
 
 1. Open the notebook in Google Colab, either with the badge above or via *File → Open notebook → GitHub*.
+
+OR 
+    
+Colab Link: https://colab.research.google.com/drive/123j_bYoIsdRew3BwsnFm2S8uJu2pj7gm?usp=sharing
+
 2. Optional: *Runtime → Change runtime type → GPU* makes the LSTM part faster. CPU works fine.
 3. *Runtime → Run all*.
 
