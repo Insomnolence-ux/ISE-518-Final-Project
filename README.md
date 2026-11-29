@@ -2,11 +2,10 @@
 
 Course project notebook that predicts the **remaining useful life (RUL)** of turbofan engines from sensor data (NASA C-MAPSS, FD001 subset). It covers the problem statement, exploratory data analysis, leakage-free data preparation, a mean baseline, linear regression, XGBoost and an LSTM, systematic parameter experiments, test evaluation (RMSE and NASA score), and engineering recommendations.
 
-**Team members:** *(add names)*
+## **Team members:** *(Muhammad Areeb (202510930), Safa Ansari (202510890))*
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<user>/<repo>/blob/main/Aircraft_Engine_RUL_Project.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/officialar33b/ISE-518-Final-Project/blob/dev/Aircraft_Engine_RUL_Project.ipynb)
 
-*(Replace `<user>` and `<repo>` in the link above with your GitHub user name and repository name.)*
 
 ---
 
@@ -29,7 +28,7 @@ No setup is needed. The notebook reads the three files straight from a public UR
 These are the files of the Kaggle dataset used in the project ([Aircraft Predictive Maintenance](https://www.kaggle.com/code/sharanharsoor/aircraft-predictive-maintenance)), which is the FD001 subset of NASA's [CMAPSS Jet Engine Simulated Data](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data). Kaggle needs a login, so the notebook reads an identical public copy on GitHub instead. `DATA_URL` in Section 2 is pinned to one fixed commit, so the files cannot change:
 
 ```python
-DATA_URL = "https://raw.githubusercontent.com/umbertogriffo/Predictive-Maintenance-using-LSTM/18de0efbec638e217763c7e7e66be5b55cce0435/Dataset/"
+DATA_URL = "https://raw.githubusercontent.com/officialar33b/ISE-518-Final-Project/data/"
 ```
 
 Make sure this repository is **public**, so the instructor can open it without an access request.
@@ -38,9 +37,6 @@ Make sure this repository is **public**, so the instructor can open it without a
 
 1. Open the notebook in Google Colab, either with the badge above or via *File → Open notebook → GitHub*.
 
-OR 
-    
-Colab Link: https://colab.research.google.com/drive/123j_bYoIsdRew3BwsnFm2S8uJu2pj7gm?usp=sharing
 
 2. Optional: *Runtime → Change runtime type → GPU* makes the LSTM part faster. CPU works fine.
 3. *Runtime → Run all*.
