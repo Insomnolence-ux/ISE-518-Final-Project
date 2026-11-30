@@ -32,8 +32,7 @@ These are the files of the Kaggle dataset used in the project ([Aircraft Predict
 DATA_URL = "https://raw.githubusercontent.com/umbertogriffo/Predictive-Maintenance-using-LSTM/18de0efbec638e217763c7e7e66be5b55cce0435/Dataset/"
 ```
 
-Make sure this repository is **public**, so the instructor can open it without an access request.
-
+As per the submision requirements, we are making sure that this repository is **public**, so the Dr can open it without an access request. the dataset is loaded from an url and not drive, so we dont have to mount the drive or request any access>
 ## How to run
 
 1. Open the notebook in Google Colab, either with the badge above or via *File → Open notebook → GitHub*.
