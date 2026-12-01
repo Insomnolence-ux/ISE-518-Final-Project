@@ -72,4 +72,4 @@ The data is simulated and public. No private or employer data is used.
 
 ## AI use
 
-Generative AI (Anthropic's Claude) was used during this project to help draft code, notebook text and the written report, and to check data sources and references. The team reviewed the material, ran the notebook and is responsible for the final content and results.
+We used Claude while working on this project. It helped us write parts of the code, the notebook text and the report, and we also used it to double-check our data sources and references. We went through everything it produced, ran the notebook ourselves, and the final work and results are our own responsibility.
